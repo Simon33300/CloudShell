@@ -1,0 +1,11 @@
+variable "resource_group_name"          { type = string }
+variable "location"                     { type = string }
+variable "tags"                         { type = map(string) }
+variable "spoke_preprod_vnet_name"      { type = string }
+variable "spoke_preprod_address_space"  { type = list(string) }
+variable "spoke_preprod_subnet_web"     { type = string }
+variable "spoke_preprod_subnet_app"     { type = string }
+variable "spoke_preprod_subnet_db"      { type = string }
+variable "hub_vnet_id"                  { type = string }
+variable "hub_vnet_name"                { type = string }
+variable "azure_firewall_private_ip"    { type = string }
